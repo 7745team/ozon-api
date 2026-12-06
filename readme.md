@@ -8,6 +8,8 @@ This is where your description should go. Take a look at [contributing.md](contr
 
 ## Installation
 
+Requires PHP 8.5 or later within the PHP 8 series.
+
 Via Composer
 
 ``` bash
